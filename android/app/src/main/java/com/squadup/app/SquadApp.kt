@@ -3,6 +3,7 @@ package com.squadup.app
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -81,6 +82,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
@@ -576,11 +578,11 @@ private fun SquadTopBar(title: String, canGoBack: Boolean, onBack: () -> Unit, o
 
 @Composable
 private fun BrandMark() {
-    Box(
-        Modifier.size(34.dp).clip(RoundedCornerShape(topStart = 11.dp, topEnd = 11.dp, bottomEnd = 11.dp, bottomStart = 3.dp))
-            .background(Brush.linearGradient(listOf(Emerald, Color(0xFF10B981)))),
-        contentAlignment = Alignment.Center,
-    ) { Text("SU", color = Canvas, fontSize = 11.sp, fontWeight = FontWeight.Black) }
+    Image(
+        painter = painterResource(id = R.drawable.ic_squadup_logo),
+        contentDescription = "SquadUp crest",
+        modifier = Modifier.size(38.dp),
+    )
 }
 
 @Composable

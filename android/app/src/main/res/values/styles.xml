@@ -1,4 +1,5 @@
 <resources>
+    <color name="squadup_launcher_background">#0B1326</color>
     <style name="SquadUpTheme" parent="@android:style/Theme.Material.NoActionBar">
         <item name="android:fontFamily">sans</item>
         <item name="android:colorAccent">#10B981</item>
