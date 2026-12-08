@@ -1,0 +1,7 @@
+.DS_Store
+.gradle/
+build/
+**/build/
+local.properties
+backend/.env
+backend/node_modules/

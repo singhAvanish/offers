@@ -1,0 +1,20 @@
+services:
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: squadup
+      POSTGRES_PASSWORD: squadup
+      POSTGRES_DB: squadup
+    ports:
+      - "5432:5432"
+    volumes:
+      - squadup-postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U squadup -d squadup"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  squadup-postgres:

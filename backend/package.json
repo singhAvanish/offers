@@ -1,0 +1,19 @@
+{
+  "name": "squadup-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SquadUp REST API, PostgreSQL persistence, and Razorpay order verification",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node --env-file=.env src/server.js",
+    "dev": "node --env-file=.env --watch src/server.js",
+    "check": "node --check src/server.js && node --check src/security.js && node --check src/razorpay.js && node --check src/routes.js"
+  },
+  "dependencies": {
+    "pg": "^8.13.1",
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

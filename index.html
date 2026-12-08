@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b1326" />
+    <meta name="description" content="Find your next game. Meet your squad. Play more." />
+    <title>SquadUp — Find your game</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" data-action="navigate" data-screen="explore" aria-label="SquadUp home">
+          <span class="brand-mark" aria-hidden="true"><span>SU</span></span>
+          <span class="brand-name">squad<span>up</span></span>
+        </a>
+        <button class="location-pill" type="button" data-action="location">
+          <span class="location-pin" aria-hidden="true">⌖</span>
+          <span>San Francisco, CA</span>
+          <span class="chevron" aria-hidden="true">⌄</span>
+        </button>
+        <div class="topbar-actions">
+          <button class="icon-button notification-button" type="button" aria-label="Notifications" data-action="notifications">
+            <span aria-hidden="true">♧</span><i></i>
+          </button>
+          <button class="avatar-button" type="button" data-action="auth" aria-label="Your profile"><span id="profile-avatar">?</span></button>
+        </div>
+      </header>
+      <main id="view" class="view" tabindex="-1"></main>
+      <nav class="bottom-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-action="navigate" data-screen="explore" type="button">
+          <span class="nav-icon" aria-hidden="true">⌕</span><span>Explore</span>
+        </button>
+        <button class="nav-item" data-action="navigate" data-screen="create" type="button">
+          <span class="nav-icon" aria-hidden="true">＋</span><span>Create</span>
+        </button>
+        <button class="nav-item" data-action="navigate" data-screen="chat" type="button">
+          <span class="nav-icon" aria-hidden="true">◉</span><span>Squad</span>
+        </button>
+        <button class="nav-item" data-action="auth" type="button">
+          <span class="nav-icon" aria-hidden="true">♙</span><span>Profile</span>
+        </button>
+      </nav>
+      <div id="overlay-root"></div>
+      <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+    </div>
+  </body>
+</html>
